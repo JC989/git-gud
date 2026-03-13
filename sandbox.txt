@@ -1,1 +1,5 @@
-Welcome to Git Gud! We have to meet with the software group at 8pm!
+Welcome to Git Gud!
+
+Darx is a colorful sort of chap.
+
+I like to use colorful language.
